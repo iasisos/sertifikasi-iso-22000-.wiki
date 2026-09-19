@@ -6,7 +6,7 @@ Standar ini dapat diterapkan oleh produsen makanan, perusahaan minuman, katering
 
 Apa Itu sertifikasi iso 22000?
 
-sertifikasi iso 22000 merupakan proses penilaian independen terhadap Sistem Manajemen Keamanan Pangan organisasi berdasarkan persyaratan ISO 22000. Standar ini menggabungkan sistem manajemen keamanan pangan dengan program prasyarat, komunikasi interaktif, dan prinsip HACCP.
+[sertifikasi iso 22000](https://ias-indonesia.org/sertifikasi-iso-22000/) merupakan proses penilaian independen terhadap Sistem Manajemen Keamanan Pangan organisasi berdasarkan persyaratan ISO 22000. Standar ini menggabungkan sistem manajemen keamanan pangan dengan program prasyarat, komunikasi interaktif, dan prinsip HACCP.
 
 Sertifikasi dapat memberikan bukti kepada pelanggan dan pihak berkepentingan bahwa organisasi memiliki pendekatan sistematis untuk mengelola risiko keamanan pangan. Sertifikasi tidak diwajibkan oleh ISO 22000 dan ISO sendiri tidak menerbitkan sertifikat. Sertifikasi dilakukan oleh lembaga sertifikasi independen.
 
